@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>张雪｜广播电视编导与 AIGC 影像作品集</title>
+<meta name="description" content="张雪的影像作品集。观看独立创作的 AIGC 蔬菜短片、品牌广告与微电影，了解从分镜设计到剪辑成片的创作过程。">
+<meta name="robots" content="noindex,noarchive"><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body id="home">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.8q0-2 2-1l12 7q2 1.2 0 2.4l-12 7q-2 1-2-1Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5q0-2-2-2H5Q3 3 3 5v9q0 2 2 2"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M5 5v14l11-7z" fill="currentColor" /><path d="M19 5v14" stroke-width="2.5"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path stroke-width="3" d="M5 19v-6M12 19V5m7 14V9"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</svg>
+<header><div class="wrap top">
+<a href="#home" class="brand"><img src="mark.svg" alt="">ZHANG XUE</a>
+<nav><a href="#home" class="active">首页</a><a href="#works">精选作品</a><a href="#about">关于我</a></nav>
+<a class="pill dark" href="#contact"><svg><use href="#mail"/></svg>联系我</a></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro">
+<div class="eyebrow">FILM PORTFOLIO <span>/</span> 2026</div>
+<h1>张雪<img src="sign.svg" alt="Zhang Xue"></h1>
+<h2>广播电视编导 <b>·</b> AIGC 影像创作者</h2>
+<p>我把番茄炒蛋拍成了一部爱情短片。<br>从剧本、分镜到 AI 画面生成和剪辑，我独立完成了两部蔬菜短片。</p>
+<div class="actions"><button class="pill blue" id="watch"><svg><use href="#play"/></svg>播放代表作</button>
+<a class="pill paper" href="#about"><svg><use href="#doc"/></svg>个人履历</a></div>
+</div>
+<div class="showcase">
+<button id="feature"><img id="cover" src="lead.webp" fetchpriority="high" alt="">
+<span id="impact"></span>
+<span class="legend"><span class="round"><svg><use href="#play"/></svg></span><span id="now" aria-live="polite"></span><time></time></span></button>
+<div class="transport"><button id="prev" aria-label="上一部作品"><svg><use href="#next"/></svg></button><button id="nextBtn" aria-label="下一部作品"><svg><use href="#next"/></svg></button><div id="track" role="group" aria-label="作品时间线"></div><span id="counter"></span></div>
+</div>
+</section>
+<section id="works"><div class="heading"><h2>精选作品 <em>Selected Works</em></h2><div id="filter" role="group" aria-label="按类型筛选"></div></div>
+<div class="grid"></div></section>
+<section id="about"><div class="heading"><h2>关于我 <em>About Me</em></h2></div>
+<div class="bio"><div><h3>张雪</h3><p>西安培华学院 · 广播电视编导本科在读<br>2024.09 — 2028.06（预计毕业）</p>
+<p>我喜欢从日常生活里找故事。在《鸡蛋犯的错》里，案板是番茄和鸡蛋约会的地方，辣椒的出现打破了平静。等它们一起掉进锅里，观众才发现，这也是一道菜的做法。</p>
+<p>除了独立制作 AI 短片，我也在团队项目中参与导演、制片、拍摄和剪辑。</p></div>
+<div class="list">
+<div><strong>在校表现</strong><span>GPA 3.38 / 5.0 · 专业前 10%</span></div>
+<div><strong>获奖经历</strong><span>2025、2026 年全国大学生广告艺术大赛三等奖</span></div>
+<div><strong>创作与实拍</strong><span>选题策划、剧本与分镜、现场调度、摄影、收音与布光</span></div>
+<div><strong>AI 影像</strong><span>GPT Image 2.0 · 即梦 Seedance 2.0</span></div>
+<div><strong>后期工具</strong><span>剪映 · Premiere Pro · After Effects · Photoshop</span></div>
+</div></div></section>
+<footer id="contact"><div class="heading"><h2>联系我 <em>Contact</em></h2></div>
+<div class="contacts"><div><a href="mailto:2892646821@qq.com">2892646821@qq.com</a><button aria-label="复制邮箱"><svg><use href="#copy"/></svg></button></div>
+<div><a href="tel:+8617889763700">178 8976 3700</a><button aria-label="复制手机号"><svg><use href="#copy"/></svg></button></div></div>
+<div class="copyright"><span>© 2026 ZHANG XUE</span><a href="#home">回到顶部</a></div></footer>
+</main>
+<dialog aria-labelledby="workTitle"><div class="viewer"><button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button><div class="screen"></div><article></article></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
